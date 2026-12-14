@@ -3,7 +3,7 @@
 
 ## Contents
 
-- [Reporting a Vulnerability](#-reporting-a-vulnerability#)
+- [Reporting a Vulnerability](#-reporting-a-vulnerability)
 - [Supported Versions](#-supported-versions)
 
 > **This document provides clear guidance on how to responsibly report and
@@ -15,7 +15,7 @@ project.**
 
 ## 🔒 Reporting a Vulnerability
  
-Please **DO NOT** file a public issue to report a security vulberability, 
+Please **DO NOT** file a public issue to report a security vulnerability,
 instead send your report privately to **security@mukli.hu**. This will help 
 ensure that any vulnerabilities that are found can be [disclosed 
 responsibly](https://en.wikipedia.org/wiki/Responsible_disclosure) to any 

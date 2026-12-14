@@ -16,14 +16,14 @@ productive experience for the entire community.**
 
 ## ❓ How to get help
 
-**GitHub Discussions** is the best place for questions, suggestions, or ideas 
-related to the project. Please check first to see if your question has already 
-been answered.
+**GitHub Discussions**, when enabled, is the best place for questions,
+suggestions, or ideas related to the project. Please check first to see if
+your question has already been answered.
 
-Use **Github Issues** exclusively for reporting **project-related bugs**, 
-**feature requests**, and issues affecting the project's functionality.  They 
-are not suitable for individual debugging tasks or solving problems in other 
-projects.
+Use **GitHub Issues** primarily for **project-related bugs**, **feature
+requests**, and other project-related reports or suggestions. The Question
+issue template is also available for project-specific help when appropriate,
+as described below. Issues are unsuitable for debugging unrelated projects.
 
 For any usage questions that are **not specific to the project itself**, please 
 ask on [Stack Overflow](https://stackoverflow.com) instead. By doing so, you are 
@@ -42,10 +42,11 @@ see if you can answer your question.
 This is the most appropriate place for debugging issues specific to your use of 
 the project, or figuring out how to use the project in a specific way.
 
-1. 📝 As a **last resort**, you may open an issue on GitHub to ask for help. 
-However, please clearly explain what you are trying to do, and list what you 
-have already attempted to solve the problem. Provide code samples, but **do 
-not** attach your entire project for someone else to debug. Review our 
+1. 📝 If Discussions is unavailable, or as a **last resort** if you still need
+help, you may open a project-specific issue using the **Question** template
+when it is available. Please clearly explain what you are trying to do and
+list what you have already attempted. Provide relevant code samples and omit your
+entire project. Review our
 [contributing guidelines](CONTRIBUTING.md).
 
 ## 🚫 What NOT to do 

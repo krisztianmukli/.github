@@ -7,7 +7,6 @@
 - [Vezetési modell: BDFL + Code Owners](#-vezetési-modell-bdfl-code-owners)
 - [Fenntartók és közreműködők](#-fenntartók-és-közreműködők)
 - [Döntéshozatali folyamat](#-döntéshozatali-folyamat)
-- [A projekt állapota és életciklusa](#-a-projekt-állapota-és-életciklusa)
 - [A projektirányítási modell módosítása](#-a-projektirányítási-modell-módosítása)
 
 > **Ez a dokumentum határozza meg a projekt irányítási struktúráját és a 
@@ -23,7 +22,7 @@ alapul. Ez azt jelenti, hogy a projekt végső irányítása és a végső
 döntéshozatali jog:
 
 1. **a kódtároló tulajdonosánál**, és  
-2. **a CODEOWNERS fájlban meghatározott kódtulajdonosoknál**
+2. **a projekt saját CODEOWNERS fájljában meghatározott kódtulajdonosoknál**
 
 van.
 
@@ -38,8 +37,8 @@ A BDFL-ek jogosultak:
 - a hozzájárulási és működési irányelveket felülbírálni,
 - vitás kérdésekben végleges döntést hozni.
 
-Ha a CODEOWNERS fájl csak a tároló tulajdonosát tartalmazza, akkor ő az egyetlen 
-BDFL.
+Ha a projekt CODEOWNERS fájlja csak a tároló tulajdonosát tartalmazza, vagy
+nincsenek kijelölt kódtulajdonosok, akkor a tulajdonos az egyetlen BDFL.
 
 ## 👥 Fenntartók és közreműködők
 
@@ -74,23 +73,10 @@ témákban.
 4. **Felelős kommunikáció** – A döntést mindig tiszteletteljes és egyértelmű 
 magyarázattal közöljük.
 
-## 🗂 A projekt állapota és életciklusa
-
-A projekt életciklusára a **[Projekt életciklusok és gyakorlatok 
-útmutatója](PRACTICES.hu.md)** dokumentumban meghatározott állapotok és 
-szabályok vonatkoznak:
-
-- Kísérleti
-- Aktívan fejlesztett
-- Karbantartott
-- Archivált
-
-A projekt aktuális állapotát a BDFL-ek határozzák meg.
-
 ## 🔄 A projektirányítási modell módosítása
 
 A dokumentum módosítása:
 
 - pull request formájában kezdeményezhető,
-- a CODEOWNERS által jelölt kódtulajdonosok felülvizsgálatát igényli,
+- a projekt CODEOWNERS fájljában kijelölt kódtulajdonosok felülvizsgálatát igényli, ha vannak ilyenek,
 - **csak a BDFL-ek jóváhagyásával** lép hatályba.

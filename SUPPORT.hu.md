@@ -16,14 +16,15 @@ a lehető leghatékonyabb legyen.**
 
 ## ❓ Hogyan kaphatsz segítséget
 
-A **GitHub Discussions** a legjobb hely a projekthez kapcsolódó kérdésekhez, 
-javaslatokhoz vagy ötletekhez. Kérlek, ellenőrizd előtte, hogy a kérdésedet már 
-nem válaszolták-e meg.
+A **GitHub Discussions**, amennyiben engedélyezve van, a legjobb hely a
+projekthez kapcsolódó kérdésekhez, javaslatokhoz vagy ötletekhez. Kérlek,
+ellenőrizd előtte, hogy a kérdésedet már nem válaszolták-e meg.
 
-A **Github Issue**-kat kizárólag a **projektre vonatkozó hibák**, a 
-**funkciókérések** és a projekt működését érintő problémák bejelentésére 
-használd.  Nem alkalmasak egyéni hibakeresési feladatokra vagy más projektekben 
-fellépő problémák megoldására.
+A **GitHub Issues** elsősorban a **projektre vonatkozó hibák**,
+**funkciókérések**, valamint egyéb, a projekthez kapcsolódó bejelentések és
+javaslatok helye. Indokolt esetben a Question hibajegysablon is használható
+a projekttel kapcsolatos segítségkérésre az alábbiak szerint. Más projektek
+hibakeresésére a hibajegyek nem alkalmasak.
 
 Bármilyen használati kérdés esetén amelyek **nem magára a projektre** 
 vonatkoznak, kérdezz inkább a [Stack Overflow](https://stackoverflow.com)n. 
@@ -43,11 +44,11 @@ működik, hátha ez megválaszolja a kérdésed.
 oldalán**. Ez a legmegfelelőbb hely a projekt használatára jellemző hibakeresésre, 
 vagy a projekt speciális használatának kitalálására. 
 
-1. 📝 **Végső megoldásként** nyithatsz egy GitHub hibajegyet, hogy segítséget 
-kérj. Arra kérünk, világosan magyarázd el, hogy mit próbáltál tenni és sorold fel 
-mit próbáltál már ki a probléma megoldására. Adjál kódmintákat, de **ne 
-csatold** a teljes projekted, hogy abban majd valaki megtalálja a hibát. Olvasd 
-el a [Közreműködési útmutató](CONTRIBUTING.hu.md)nkat.
+1. 📝 Ha a Discussions nem érhető el, vagy **végső megoldásként**, ha még
+mindig segítségre van szükséged, nyithatsz a projekttel kapcsolatos hibajegyet
+a **Question** sablon segítségével, amennyiben az elérhető. Világosan
+magyarázd el, mit szeretnél elérni, és sorold fel, mit próbáltál már ki.
+Csak releváns kódmintákat adj, és a teljes projektet ne csatold. Olvasd el a [Közreműködési útmutatót](CONTRIBUTING.hu.md).
 
 ## 🚫 Mit NE tegyél 
 

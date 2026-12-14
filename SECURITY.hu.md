@@ -15,7 +15,7 @@ betartása védi a közösséget és javítja a projekt minőségét.**
 ## 🔒 Sebezhetőség bejelentése
 
 Kérlek, **NE PUBLIKÁLJ NYILVÁNOSAN** biztonsági rést, hanem küldd el nekünk 
-személyesen a **security@mukli.hu** címre. Ez segít biztosítani, hogy a talált 
+privát e-mailben a **security@mukli.hu** címre. Ez segít biztosítani, hogy a talált
 biztonsági rések 
 [felelősségteljesen](https://en.wikipedia.org/wiki/Responsible_disclosure) 
 nyilvánosságra hozhatók legyenek az érintett felek számára.

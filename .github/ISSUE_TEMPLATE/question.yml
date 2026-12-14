@@ -8,7 +8,7 @@ body:
       value: |
         🙋‍♂️ **Thanks for your question!**  
         Please fill out the form below so we can help you more effectively.  
-        If it's more of a general discussion topic, consider using [GitHub Discussions](https://github.com/krisztianmukli/REPO/discussions) if available.
+        Please use this project's GitHub Discussions tab first, if available. Use this form for project-specific help when Discussions is unavailable or as a last resort.
 
   - type: checkboxes
     id: terms

@@ -32,9 +32,10 @@ Acting like an asshole will not be tolerated.
 
 ## 💡 Asking Questions
 
-See our [Support Guide](SUPPORT.md). In short, GitHub issues are not the 
-appropriate place to debug your specific project, but should be reserved for 
-filing bugs and feature requests.
+See our [Support Guide](SUPPORT.md). Use GitHub Discussions for questions when
+available. GitHub Issues is primarily for project-related reports and
+suggestions. For project-specific help, use the Question template when the
+conditions in the Support Guide are met.
 
 ## 📥 Opening an Issue
 
@@ -44,8 +45,8 @@ up-to-date, see if updating fixes your issue first.
 
 ### 🔒 Reporting Security Issues
 
-Review our [Security Policy](SECURITY.md). **Do not** file a public issue for 
-security vulnerabilities.
+Report security vulnerabilities privately as described in our
+[Security Policy](SECURITY.md).
 
 ### 🪲 Bug Reports and Other Issues
 

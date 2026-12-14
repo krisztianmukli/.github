@@ -33,9 +33,11 @@ projekthez. A seggfejként való viselkedést nem toleráljuk.
 
 ## 💡 Kérdések feltevése
 
-Lásd a [Támogatási útmutatót](SUPPORT.hu.md). Röviden, a GitHub Issues nem a 
-megfelelő hely az adott projekted hibakeresésére, hanem a hibák és 
-funkciókérések bejelentésére tartjuk fenn.
+Lásd a [Támogatási útmutatót](SUPPORT.hu.md). Kérdésfeltevésre a GitHub
+Discussions felületét használd, amennyiben elérhető. A GitHub Issues elsősorban
+a projektet érintő bejelentések és javaslatok helye. A projekttel kapcsolatos
+segítségkérésre a Question sablon használható a Támogatási útmutatóban leírt
+feltételek szerint.
 
 ## 📥 Egy probléma megnyitása
 
@@ -46,8 +48,8 @@ vagy naprakész, először nézd meg, hogy a frissítés megoldja-e a problémá
 
 ### 🔒 Biztonsági problémák jelentése
 
-Tekintsd át a [Biztonsági szabályzatunkat](SECURITY.hu.md). **Ne** jelents be 
-biztonsági résről nyilvánosan hibajegyet!
+A biztonsági réseket privát módon jelentsd be a
+[Biztonsági szabályzatunkban](SECURITY.hu.md) leírtak szerint.
 
 ### 🪲 Hibajelentések és egyéb problémák
 

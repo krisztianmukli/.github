@@ -7,7 +7,6 @@
 - [Leadership Model: BDFL + Code Owners](#-leadership-model-bdfl-code-owners)
 - [Maintainers and Contributors](#-maintainers-and-contributors)
 - [Decision-Making Process](#-decision-making-process)
-- [Project Lifecycle and State](#-project-lifecycle-and-state)
 - [Modifying This Governance Document](#-modifying-this-governance-document)
 
 > **This document defines the governance structure of the project and the process by 
@@ -22,7 +21,7 @@ Life)](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life)** governance
 model.  This means that final authority over the project is held by:
 
 1. **The repository owner**, and
-2. **The code owners listed in the CODEOWNERS file**
+2. **The code owners listed in the project's own CODEOWNERS file**
 
 Together, these individuals or teams constitute the "BDFL" for the project.
 
@@ -35,8 +34,8 @@ BDFLs have the authority to:
 - overrule or amend contribution and operational guidelines,
 - resolve disputes with final authority.
 
-If the CODEOWNERS file contains only the repository owner, then the owner is the 
-sole BDFL.
+If the project's CODEOWNERS file contains only the repository owner, or no code
+owners are configured, the owner is the sole BDFL.
 
 ## 👥 Maintainers and Contributors
 
@@ -72,22 +71,10 @@ path forward.
 4. **Respectful Communication** – Decisions are always communicated clearly and 
 respectfully.
 
-## 🗂 Project Lifecycle and State
-
-The project lifecycle follows the states defined in **[Project Lifecycle and 
-Practices](PRACTICES.md)** guidelines:
-
-- Experimental
-- Actively developed
-- Maintained
-- Archived
-
-The current state is determined by the BDFLs.
-
 ## 🔄 Modifying This Governance Document
 
 Changes to this document:
 
 - must be proposed through a pull request,
-- must be reviewed by the code owners listed in CODEOWNERS,
+- must be reviewed by the code owners listed in the project's CODEOWNERS file, if configured,
 - become effective **only with BDFL approval**.
